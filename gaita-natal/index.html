@@ -10,7 +10,7 @@
 <meta property="og:image" content="img/gaita.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&family=Playfair+Display:ital,wght@0,600;0,800;1,600;1,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Figtree:wght@400;500;700;800&family=Playfair+Display:ital,wght@0,600;0,800;1,600;1,800&display=swap" rel="stylesheet">
 <style>
   :root{
     --noite:#170d07;
@@ -50,61 +50,67 @@
   .garantia-mini{display:block;text-align:center;font-size:14px;color:rgba(246,236,220,.6);margin-top:14px}
 
   /* topo */
-  .topo{position:absolute;top:0;left:0;right:0;z-index:5;padding:18px 0}
-  .topo .miolo{display:flex;align-items:center;justify-content:space-between}
-  .topo img{height:30px;width:auto}
-  .topo span{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--latao-claro);font-size:16px}
+  .topo{position:relative;z-index:5;padding:14px 0;background:var(--noite)}
+  .topo .miolo{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .topo img{height:28px;width:auto}
+  .topo a{font-weight:700;font-size:14px;color:var(--latao-claro);text-decoration:none;padding:7px 14px;border:1px solid rgba(217,166,78,.5);border-radius:99px;white-space:nowrap;transition:background .2s}
+  .topo a:hover{background:rgba(217,166,78,.15)}
 
-  /* abertura */
-  .abertura{position:relative;padding:96px 0 64px;background:
-      radial-gradient(120% 70% at 50% 0%,rgba(179,38,30,.28),transparent 60%),
-      linear-gradient(180deg,#1f120a 0%,var(--noite) 100%);overflow:hidden}
-  .abertura .grade{display:grid;gap:36px}
+  /* abertura: a gaita na foto, com a etiqueta de presente pendurada */
+  .abertura{position:relative;padding:0 0 64px;background:var(--noite);overflow:hidden}
+  .palco{position:relative;height:min(82vw,480px);overflow:hidden}
+  .palco>img{width:100%;height:100%;object-fit:cover;object-position:68% 50%}
+  .palco::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 55%,var(--noite) 99%),radial-gradient(80% 60% at 70% 45%,transparent 40%,rgba(23,13,7,.45))}
+  .abertura .texto{position:relative;z-index:2;margin-top:-34px}
   .abertura h1{font-size:clamp(40px,11vw,68px);margin-bottom:18px}
   .abertura h1 em{display:block;font-style:italic;font-weight:600;color:var(--latao-claro)}
-  .abertura .sub{font-size:18px;color:rgba(246,236,220,.82);max-width:34ch;margin-bottom:26px}
-  .selos{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;font-size:14px;color:rgba(246,236,220,.75)}
+  .abertura .sub{font-size:18px;color:rgba(246,236,220,.82);max-width:36ch;margin-bottom:26px}
+  .parcela{text-align:center;font-size:15px;color:rgba(246,236,220,.75);margin-top:12px}
+  .parcela b{color:var(--creme)}
+  .selos{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:14px;color:rgba(246,236,220,.75)}
   .selos li{list-style:none;display:flex;align-items:center;gap:7px}
   .selos li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--latao)}
 
-  /* o presente embrulhado: a peça marcante da página */
-  .presente{position:relative;margin:6px 6px 26px;border-radius:18px;overflow:visible}
-  .presente .foto{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.55);transform:rotate(-2deg)}
-  .presente .foto img{width:100%;aspect-ratio:3/2;object-fit:cover}
-  .presente .fita-v,.presente .fita-h{position:absolute;background:linear-gradient(90deg,var(--azevinho-escuro),var(--azevinho) 30%,#d6463c 50%,var(--azevinho) 70%,var(--azevinho-escuro));box-shadow:0 0 12px rgba(0,0,0,.35)}
-  .presente .fita-v{top:0;bottom:0;left:72%;width:30px}
-  .presente .fita-h{left:0;right:0;top:62%;height:30px;background:linear-gradient(180deg,var(--azevinho-escuro),var(--azevinho) 30%,#d6463c 50%,var(--azevinho) 70%,var(--azevinho-escuro))}
-  .presente .laco{position:absolute;left:72%;top:62%;width:110px;transform:translate(-42%,-56%) rotate(-2deg);filter:drop-shadow(0 6px 8px rgba(0,0,0,.4))}
-  .etiqueta{position:absolute;left:-4px;bottom:-30px;transform:rotate(-6deg);background:#e8d2a6;color:var(--tinta);padding:12px 18px 12px 30px;border-radius:6px 14px 14px 6px;font-family:var(--serif);font-style:italic;font-weight:600;font-size:17px;line-height:1.25;box-shadow:0 10px 20px rgba(0,0,0,.4);max-width:230px}
-  .etiqueta::before{content:"";position:absolute;left:11px;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:var(--noite)}
-  .etiqueta small{display:block;font-family:var(--sans);font-style:normal;font-weight:700;font-size:12px;color:var(--azevinho-escuro)}
+  /* etiqueta de presente: cordão listrado, ilhós de latão, letra de mão */
+  .etiqueta{position:absolute;top:0;left:3%;z-index:3;width:112px;transform-origin:50% 0;filter:drop-shadow(0 12px 14px rgba(0,0,0,.5))}
+  .etiqueta .cordao{position:absolute;left:50%;top:0;width:3px;height:50px;margin-left:-1.5px;z-index:2;border-radius:2px;background:repeating-linear-gradient(-50deg,#c0352b 0 4px,#f6ecdc 4px 8px)}
+  .cartao{position:relative;margin-top:32px;padding:38px 8px 12px;text-align:center;color:var(--tinta);background:linear-gradient(165deg,#f4e5c4 0%,#e4cc9c 60%,#d6b880 100%);clip-path:polygon(30% 0,70% 0,100% 15%,100% 100%,0 100%,0 15%)}
+  .cartao::before{content:"";position:absolute;inset:30px 6px 6px;border:1.5px dashed rgba(126,23,18,.4);border-radius:3px}
+  .cartao .ilhos{position:absolute;top:11px;left:50%;width:15px;height:15px;margin-left:-7.5px;border-radius:50%;background:radial-gradient(circle,#2a1a10 0 40%,#f0cf8a 45%,#b8862f 70%,#7d5a1d 100%)}
+  .cartao small{display:block;font-weight:800;font-size:11px;color:var(--azevinho-escuro)}
+  .cartao strong{display:block;font-family:"Caveat",cursive;font-weight:700;font-size:23px;line-height:.95;margin:2px 0 7px}
+  .cartao span{display:block;font-family:"Caveat",cursive;font-size:16px;line-height:1;color:var(--azevinho-escuro)}
   @media (prefers-reduced-motion:no-preference){
-    .presente .foto{animation:chega .9s cubic-bezier(.2,.8,.2,1) both}
-    .presente .fita-v{animation:fitav .7s .5s ease-out both}
-    .presente .fita-h{animation:fitah .7s .6s ease-out both}
-    .presente .laco,.etiqueta{animation:surge .5s 1.1s ease-out both}
+    .palco>img{animation:respira 16s ease-in-out infinite alternate}
+    .etiqueta{animation:pendura 1.6s .35s cubic-bezier(.3,.7,.3,1) both,balanco 5s 1.95s ease-in-out infinite}
   }
-  @keyframes chega{from{opacity:0;transform:rotate(-6deg) translateY(30px) scale(.94)}}
-  @keyframes fitav{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
-  @keyframes fitah{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
-  @keyframes surge{from{opacity:0;transform:translate(-42%,-56%) scale(.5)}}
-  .etiqueta{animation-name:surgeetq!important}
-  @keyframes surgeetq{from{opacity:0;transform:rotate(-14deg) translateY(10px)}}
+  @keyframes respira{from{transform:scale(1.02)}to{transform:scale(1.09) translateX(-1.5%)}}
+  @keyframes pendura{0%{transform:translateY(-110%) rotate(0)}45%{transform:translateY(0) rotate(10deg)}65%{transform:rotate(-6deg)}82%{transform:rotate(3deg)}100%{transform:rotate(0)}}
+  @keyframes balanco{0%,100%{transform:rotate(0)}25%{transform:rotate(3.5deg)}75%{transform:rotate(-3.5deg)}}
 
-  /* fita com texto */
-  .fita{background:var(--azevinho);color:var(--latao-claro);border-block:3px solid var(--latao);padding:11px 0;overflow:hidden;white-space:nowrap;font-family:var(--serif);font-style:italic;font-weight:600;font-size:17px}
-  .fita div{display:inline-block;animation:corre 30s linear infinite}
-  .fita span{margin:0 22px}
-  @keyframes corre{to{transform:translateX(-50%)}}
-  @media (prefers-reduced-motion:reduce){.fita div{animation:none}}
+  /* faixas que correm sem fim, cruzadas como fita de presente */
+  .cruza{position:relative;z-index:4;overflow:hidden;padding:22px 0;margin:-22px 0}
+  .fita{width:106%;margin-left:-3%;transform:rotate(-1.8deg);overflow:hidden;white-space:nowrap;background:var(--azevinho);color:#fff;border-block:2px solid var(--latao);box-shadow:0 10px 24px rgba(0,0,0,.35);padding:13px 0;font-family:var(--serif);font-style:italic;font-weight:600;font-size:18px;line-height:1.3}
+  .fita.volta{transform:rotate(1.5deg);background:var(--pinho)}
+  .fita .trilho{display:flex;width:max-content;animation:corre var(--t,40s) linear infinite}
+  .fita.volta .trilho{animation-direction:reverse}
+  .fita .grupo{display:flex;align-items:center;flex-shrink:0}
+  .fita span{padding:0 20px}
+  .fita i{color:var(--latao-claro)}
+  @keyframes corre{to{transform:translateX(calc(-1 * var(--w,50%)))}}
+  @media (prefers-reduced-motion:reduce){.fita .trilho{animation:none}}
 
   /* seções claras */
   .clara{background:var(--creme);color:var(--tinta)}
   .clara .suave{color:rgba(42,26,16,.72)}
   .verde{background:var(--pinho)}
 
-  .video{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000;margin-top:26px}
-  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .video{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;border-radius:14px;overflow:hidden;background:#000;margin-top:26px;cursor:pointer}
+  .video img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .video:hover img{transform:scale(1.04)}
+  .video .play{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:var(--azevinho);box-shadow:0 0 0 0 rgba(179,38,30,.6);animation:chama 2s ease-out infinite}
+  .video .play::after{content:"";position:absolute;left:30px;top:24px;border-left:24px solid #fff;border-block:14px solid transparent}
+  @keyframes chama{70%{box-shadow:0 0 0 18px rgba(179,38,30,0)}100%{box-shadow:0 0 0 0 rgba(179,38,30,0)}}
 
   .gaita-foto{border-radius:16px;margin:26px 0 8px;box-shadow:0 18px 40px rgba(42,26,16,.25)}
   .nota{font-size:14px;color:rgba(42,26,16,.6)}
@@ -195,16 +201,24 @@
   footer p+p{margin-top:8px}
   footer img{height:24px;width:auto;margin-bottom:16px}
 
-  /* botão que acompanha no celular */
-  .fixo{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(23,13,7,.94);backdrop-filter:blur(6px);border-top:1px solid rgba(217,166,78,.3);transform:translateY(110%);transition:transform .3s}
+  /* botão que acompanha no celular, com o preço do lado */
+  .fixo{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;align-items:center;gap:12px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(23,13,7,.95);backdrop-filter:blur(6px);border-top:1px solid rgba(217,166,78,.3);transform:translateY(110%);transition:transform .3s}
   .fixo.mostra{transform:none}
-  .fixo .botao{padding:15px;font-size:17px}
+  .fixo .preco-mini{line-height:1.2;white-space:nowrap}
+  .fixo .preco-mini small{display:block;font-size:12px;color:rgba(246,236,220,.65)}
+  .fixo .preco-mini b{font-size:17px}
+  .fixo .botao{flex:1;padding:14px 12px;font-size:16px}
 
   @media (min-width:900px){
     section{padding:100px 0}
-    .abertura{padding:130px 0 100px}
-    .abertura .grade{grid-template-columns:1fr 1.05fr;align-items:center;gap:56px}
+    .abertura{padding:56px 0 100px}
+    .abertura .grade{display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:56px;max-width:1080px;margin:0 auto;padding:0 22px}
+    .abertura .texto{order:-1;margin:0;padding:0}
+    .palco{height:540px;border-radius:22px;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+    .palco::after{background:radial-gradient(80% 60% at 70% 45%,transparent 40%,rgba(23,13,7,.45))}
+    .etiqueta{left:8%;width:140px}
     .abertura .botao{width:auto;display:inline-flex;padding:19px 36px}
+    .parcela{text-align:left}
     .planos{grid-template-columns:1.1fr 1fr;align-items:start}
     .alunos{grid-template-columns:repeat(4,1fr)}
     .fixo{display:none}
@@ -231,8 +245,6 @@
   .botao:active{transform:scale(.98)}
   .plano{transition:transform .25s ease-out,box-shadow .25s}
   .plano.visto:hover{transform:translateY(-4px) scale(1.03)}
-  .fita.volta div{animation-name:volta;animation-duration:34s}
-  @keyframes volta{from{transform:translateX(-50%)}to{transform:none}}
   details[open]>*:not(summary){animation:abre .3s ease-out}
   @keyframes abre{from{opacity:0;transform:translateY(-6px)}}
   .barra{overflow:hidden}
@@ -244,7 +256,7 @@
   @keyframes estrela{50%{transform:scale(1.3)}}
   @media (prefers-reduced-motion:reduce){
     .anima .revela,.anima .abertura .entra{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}
-    .seta,.botao::before,.botao::after,.barra::before,.raio,.fita i{animation:none!important}
+    .seta,.video .play,.botao::before,.botao::after,.barra::before,.raio,.fita i{animation:none!important}
   }
 </style>
 </head>
@@ -253,49 +265,48 @@
 <header class="topo">
   <div class="miolo largo">
     <img src="img/logo.webp" alt="GaitaON" width="400" height="94">
-    <span>Especial de Natal</span>
+    <a href="#oferta">Ver preços</a>
   </div>
 </header>
 
 <main>
 <section class="abertura">
-  <div class="miolo largo grade">
-    <div>
+  <div class="grade">
+    <div class="palco">
+      <img src="img/gaita.webp" alt="Gaita SHG Hering Master Blues sobre um tecido marrom" width="1000" height="667" fetchpriority="high">
+      <div class="etiqueta" aria-hidden="true">
+        <i class="cordao"></i>
+        <div class="cartao"><i class="ilhos"></i><small>Para:</small><strong>quem sempre quis tocar</strong><span>com carinho, GaitaON</span></div>
+      </div>
+    </div>
+    <div class="miolo texto">
       <h1>Neste Natal, o presente <em>é tocar gaita.</em></h1>
       <p class="sub">Curso GaitaON com acesso vitalício e uma gaita SHG Hering entregue na sua casa. Com 15 minutos por dia você sai do zero e chega no seu primeiro repertório, sem precisar de dom.</p>
       <a class="botao" href="#oferta">Quero meu presente de Natal</a>
+      <p class="parcela"><b>12x de R$ 46,54</b> com a gaita e o frete inclusos</p>
       <ul class="selos">
         <li>Gaita e frete inclusos</li>
         <li>Acesso para sempre</li>
         <li>Garantia de 15 dias</li>
       </ul>
     </div>
-    <div class="presente" aria-hidden="true">
-      <div class="foto">
-        <img src="img/gaita.webp" alt="" width="1000" height="667">
-        <div class="fita-v"></div>
-        <div class="fita-h"></div>
-      </div>
-      <svg class="laco" viewBox="0 0 120 80"><defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#7e1712"/><stop offset=".5" stop-color="#d6463c"/><stop offset="1" stop-color="#7e1712"/></linearGradient></defs><path d="M60 40 C40 10 8 4 6 22 C4 40 36 46 60 40Z" fill="url(#l)"/><path d="M60 40 C80 10 112 4 114 22 C116 40 84 46 60 40Z" fill="url(#l)"/><path d="M56 42 L38 76 L50 72 L56 80 L60 44Z M64 42 L82 76 L70 72 L64 80 L60 44Z" fill="#9e1f18"/><ellipse cx="60" cy="40" rx="11" ry="9" fill="#c2342b"/></svg>
-      <div class="etiqueta"><small>Para:</small>quem sempre quis tocar</div>
-    </div>
   </div>
   <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
 </section>
 
-<div class="fita" aria-hidden="true"><div><span>Natal GaitaON</span><i>✦</i><span>gaita SHG Hering inclusa</span><i>✦</i><span>frete incluso</span><i>✦</i><span>acesso vitalício</span><i>✦</i><span>Natal GaitaON</span><i>✦</i><span>gaita SHG Hering inclusa</span><i>✦</i><span>frete incluso</span><i>✦</i><span>acesso vitalício</span></div></div>
+<div class="cruza" aria-hidden="true"><div class="fita"><div class="trilho"><div class="grupo"><span>Natal GaitaON</span><i>✦</i><span>Gaita SHG Hering inclusa</span><i>✦</i><span>Frete incluso</span><i>✦</i><span>Acesso vitalício</span><i>✦</i><span>Garantia de 15 dias</span><i>✦</i></div></div></div></div>
 
 <section class="clara">
   <div class="miolo">
     <h2>Veja como iniciantes aprendem mesmo com a rotina corrida</h2>
     <p class="suave">Aperte o play e veja como é uma aula por dentro.</p>
-    <div class="video"><iframe src="https://www.youtube.com/embed/oysi7gqeX8s" title="Como funciona o GaitaON" referrerpolicy="strict-origin-when-cross-origin"loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <button class="video" type="button" data-yt="oysi7gqeX8s" aria-label="Assistir ao vídeo: como é uma aula do GaitaON"><img src="https://i.ytimg.com/vi/oysi7gqeX8s/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play"></span></button>
   </div>
 </section>
 
 <section class="clara" style="padding-top:0">
   <div class="miolo">
-    <h2>A gaita vem embrulhada junto com o curso</h2>
+    <h2>A gaita vai junto com o curso</h2>
     <p>Ao se inscrever, você recebe em casa uma gaita SHG Hering. Nada de pesquisar qual comprar para começar: ela chega pronta pra primeira aula, com o frete por nossa conta.</p>
     <img class="gaita-foto" src="img/gaita-oferta.webp" alt="Gaita SHG Hering Master Blues" width="800" height="450" loading="lazy">
     <p class="nota">*Na opção Curso Vitalício + Gaita.</p>
@@ -371,7 +382,7 @@
   </div>
 </section>
 
-<div class="fita volta" aria-hidden="true"><div><span>Natal GaitaON</span><i>✦</i><span>gaita SHG Hering inclusa</span><i>✦</i><span>frete incluso</span><i>✦</i><span>acesso vitalício</span><i>✦</i><span>Natal GaitaON</span><i>✦</i><span>gaita SHG Hering inclusa</span><i>✦</i><span>frete incluso</span><i>✦</i><span>acesso vitalício</span></div></div>
+<div class="cruza" aria-hidden="true"><div class="fita volta"><div class="trilho"><div class="grupo"><span>Natal GaitaON</span><i>✦</i><span>Gaita SHG Hering inclusa</span><i>✦</i><span>Frete incluso</span><i>✦</i><span>Acesso vitalício</span><i>✦</i><span>Garantia de 15 dias</span><i>✦</i></div></div></div></div>
 
 <section class="oferta" id="oferta">
   <div class="miolo largo">
@@ -477,7 +488,7 @@
   </div>
 </footer>
 
-<div class="fixo" id="fixo"><a class="botao" href="#oferta">Quero meu presente de Natal</a></div>
+<div class="fixo" id="fixo"><div class="preco-mini"><small>Curso + gaita</small><b>12x R$ 46,54</b></div><a class="botao" href="#oferta">Quero meu presente</a></div>
 
 <script>
   // botão fixo aparece depois da abertura e some quando a oferta está na tela
@@ -517,6 +528,32 @@
     els.forEach(el => io.observe(el));
     document.documentElement.classList.add('anima');
   })();
+</script>
+<script>
+  // faixas: repete o texto até cobrir a tela e anda sempre na mesma velocidade, sem buraco
+  document.querySelectorAll('.fita').forEach(fita => {
+    const trilho = fita.querySelector('.trilho'), grupo = trilho.querySelector('.grupo');
+    function monta(){
+      trilho.querySelectorAll('.grupo:not(:first-child)').forEach(g => g.remove());
+      const w = grupo.getBoundingClientRect().width;
+      if (!w) return;
+      for (let i = 0, n = Math.ceil(fita.offsetWidth / w) + 1; i < n; i++) trilho.appendChild(grupo.cloneNode(true));
+      trilho.style.setProperty('--w', w + 'px');
+      trilho.style.setProperty('--t', (w / 60) + 's');
+    }
+    monta(); document.fonts.ready.then(monta);
+    let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(monta, 200); });
+  });
+  // vídeo: só carrega o YouTube quando a pessoa aperta o play
+  document.querySelectorAll('[data-yt]').forEach(b => b.addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.src = 'https://www.youtube.com/embed/' + b.dataset.yt + '?autoplay=1&rel=0';
+    f.title = 'Como é uma aula do GaitaON';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0';
+    b.replaceChildren(f); b.style.cursor = 'default';
+  }, { once: true }));
 </script>
 </body>
 </html>
