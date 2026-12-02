@@ -258,6 +258,10 @@
     .anima .revela,.anima .abertura .entra{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}
     .seta,.video .play,.botao::before,.botao::after,.barra::before,.raio,.fita i{animation:none!important}
   }
+/* primeira faixa desce pra tampar o marrom entre o topo e a parte clara */
+.abertura + .cruza{top:28px}
+.abertura + .cruza .fita{box-shadow:0 4px 8px rgba(0,0,0,.2)}
+@media (min-width:1500px){.abertura + .cruza .fita{transform:rotate(-1.2deg)}}
 </style>
 </head>
 <body>
