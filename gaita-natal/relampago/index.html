@@ -5,9 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Oferta relâmpago de Natal | GaitaON + gaita SHG Hering</title>
 <meta name="description" content="Neste Natal, aprenda a tocar gaita com 15 minutos por dia. Curso GaitaON com acesso vitalício e uma gaita SHG Hering entregue na sua casa.">
-<meta property="og:title" content="Neste Natal, o presente é tocar gaita">
+<meta property="og:title" content="Oferta relâmpago de Natal: curso de gaita + gaita SHG Hering">
 <meta property="og:description" content="Curso GaitaON vitalício + gaita SHG Hering com frete incluso.">
-<meta property="og:image" content="../img/gaita.webp">
+<meta property="og:image" content="https://ntdyx.github.io/paginas-da-carol/gaita-natal/img/gaita.webp">
+<meta property="og:url" content="https://ntdyx.github.io/paginas-da-carol/gaita-natal/relampago/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Figtree:wght@400;500;700;800&family=Playfair+Display:ital,wght@0,600;0,800;1,600;1,800&display=swap" rel="stylesheet">
@@ -282,6 +283,20 @@
 .abertura + .cruza{top:28px}
 .abertura + .cruza .fita{box-shadow:0 4px 8px rgba(0,0,0,.2)}
 @media (min-width:1500px){.abertura + .cruza .fita{transform:rotate(-1.2deg)}}
+/* 02/12: resultado, preço por dia e botão na 1ª tela do celular */
+.destaque{font-size:17px;line-height:1.4;font-weight:700;color:var(--creme);margin:0 0 16px;max-width:36ch}
+.dia{display:block;font-size:13.5px;opacity:.85;margin-top:3px}
+.musicas{font-size:15px;color:var(--latao-claro);margin:0 0 18px;max-width:40ch}
+.abertura .sub{margin:20px 0 12px}
+.preco .dia{margin:6px 0 0}
+@media (max-width:899px){
+  .palco{height:min(56vw,400px)}
+  .abertura .texto{margin-top:-24px}
+  .abertura h1{font-size:clamp(33px,9.2vw,56px);margin-bottom:12px}
+  .etiqueta{width:104px;zoom:.74}
+  .etiqueta .cordao{height:30px}
+  .cartao{margin-top:14px;padding-top:30px}
+}
 </style>
 </head>
 <body>
@@ -307,9 +322,11 @@
     </div>
     <div class="miolo texto">
       <h1>Seu presente de Natal <em>tem pouco tempo.</em></h1>
-      <p class="sub">Curso GaitaON com acesso vitalício e uma gaita SHG Hering entregue na sua casa, no preço relâmpago de Natal. Com 15 minutos por dia você sai do zero e chega no seu primeiro repertório, sem precisar de dom.</p>
+      <p class="destaque">Estudando com frequência, em média em 2 semanas você toca sua primeira música.</p>
       <a class="botao" href="#oferta">Garantir o preço relâmpago</a>
-      <p class="parcela"><b>12x de R$ 46,54</b> com a gaita e o frete inclusos</p>
+      <p class="parcela"><b>12x de R$ 46,54</b> com a gaita e o frete inclusos<span class="dia">cerca de R$ 1,53 por dia, durante 12 meses</span></p>
+      <p class="sub">Curso GaitaON com acesso vitalício e uma gaita SHG Hering entregue na sua casa, no preço relâmpago de Natal. Com 15 minutos por dia você sai do zero e chega no seu primeiro repertório, sem precisar de dom.</p>
+      <p class="musicas">No repertório do curso: Asa Branca, Anunciação e Hallelujah.</p>
       <p class="ate" data-ate></p>
       <div class="relogio" data-relogio></div>
       <p class="prova">Com Felipe Custódio: mais de 10 anos ensinando, mais de 300 alunos, artista representante da SHG Hering.</p>
@@ -426,8 +443,8 @@
         <h3>Curso Vitalício + Gaita SHG Hering</h3>
         <p class="pra">Tudo incluso, com a gaita entregue em casa</p>
         <img src="../img/gaita-oferta.webp" alt="" width="800" height="450" loading="lazy">
-        <div class="preco"><s>de R$ 679,70</s><strong><small>12x de</small> R$ 46,54</strong><span>ou R$ 450,00 à vista</span><em class="economia">Você economiza R$ 229,70 à vista</em></div>
-        <p class="conta-gaita">Só <b>R$ 100 a mais</b> que o curso sozinho, e a gaita (R$ 392) chega na sua casa com frete incluso.</p>
+        <div class="preco"><s>de R$ 679,70</s><strong><small>12x de</small> R$ 46,54</strong><span>ou R$ 450,00 à vista</span><em class="economia">Você economiza R$ 229,70 à vista</em><span class="dia">cerca de R$ 1,53 por dia, durante 12 meses</span></div>
+        <p class="conta-gaita">Só <b>R$ 100 a mais</b> que o curso sozinho (R$ 10,34 a mais por parcela), e a gaita (R$ 392) chega na sua casa com frete incluso.</p>
         <ul class="inclui">
           <li>Curso completo com acesso vitalício</li>
           <li>Suporte direto pelo WhatsApp</li>
@@ -537,6 +554,7 @@
     const falta = Math.max(0, FIM - Date.now());
     const d = Math.floor(falta / 864e5), h = Math.floor(falta % 864e5 / 36e5), m = Math.floor(falta % 36e5 / 6e4), s = Math.floor(falta % 6e4 / 1e3);
     if (!falta) {
+      location.replace('../' + location.search); // acabou o prazo: vai pra versão de Natal
       document.querySelectorAll('[data-curto]').forEach(el => el.textContent = 'encerrada');
       document.querySelectorAll('[data-relogio]').forEach(el => el.innerHTML = '<p class="acabou">A oferta relâmpago terminou.</p>');
       return;
