@@ -284,7 +284,9 @@
 @media (min-width:1500px){.abertura + .cruza .fita{transform:rotate(-1.2deg)}.abertura + .cruza + section{--q:2.1vw}}
 /* 02/12: resultado, preço por dia e botão na 1ª tela do celular */
 .resultado{font-size:17px;line-height:1.4;font-weight:700;color:var(--creme);margin:0 0 16px;max-width:36ch}
-section.clara + section.clara{margin-top:-1px;position:relative}
+/* blocos claros seguidos viram uma seção só: sem linha de emenda e com respiro no título */
+.miolo.emenda{margin-top:88px}
+@media (min-width:900px){.miolo.emenda{margin-top:112px}}
 .abertura h1{text-wrap:balance}
 .numeros b{white-space:nowrap;font-size:clamp(25px,7vw,30px)}
 .dia{display:block;font-size:13.5px;opacity:.85;margin-top:3px}
@@ -300,8 +302,12 @@ section.clara + section.clara{margin-top:-1px;position:relative}
   .cartao{margin-top:14px;padding-top:30px}
 }
 </style>
+<!-- rastreio igual ao da página original do GaitaON -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NV27M87D');</script>
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','421677223468470');fbq('track','PageView');</script>
 </head>
 <body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NV27M87D" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <a class="barra" href="#oferta" style="text-decoration:none"><span class="raio">⚡</span> Oferta relâmpago de Natal acaba em <span class="tempo" data-curto>--</span></a>
 
@@ -350,10 +356,7 @@ section.clara + section.clara{margin-top:-1px;position:relative}
     <p class="suave">Aperte o play e veja como é uma aula por dentro.</p>
     <button class="video" type="button" data-yt="oysi7gqeX8s" aria-label="Assistir ao vídeo: como é uma aula do GaitaON"><img src="https://i.ytimg.com/vi/oysi7gqeX8s/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play"></span></button>
   </div>
-</section>
-
-<section class="clara" style="padding-top:0">
-  <div class="miolo">
+  <div class="miolo emenda">
     <h2>A gaita vai junto com o curso</h2>
     <p>Ao se inscrever, você recebe em casa uma gaita SHG Hering. Nada de pesquisar qual comprar para começar: ela chega pronta pra primeira aula, com o frete por nossa conta.</p>
     <img class="gaita-foto" src="../img/gaita-oferta.webp" alt="Gaita SHG Hering Master Blues" width="800" height="450" loading="lazy">
@@ -493,10 +496,7 @@ section.clara + section.clara{margin-top:-1px;position:relative}
     <a class="botao zap" data-zap hidden>Falar no WhatsApp</a>
     <img class="whats" src="../img/whatsapp.webp" alt="Mensagem de aluno no WhatsApp: Fala professor! Já estou começando a primeira música do repertório." width="560" height="560" loading="lazy">
   </div>
-</section>
-
-<section class="clara professor" style="padding-top:0">
-  <div class="miolo">
+  <div class="miolo professor emenda">
     <h2>Quem vai te ensinar</h2>
     <div class="fotos">
       <img src="../img/felipe.webp" alt="Felipe Custódio tocando gaita" width="600" height="900" loading="lazy">
@@ -643,6 +643,17 @@ section.clara + section.clara{margin-top:-1px;position:relative}
     const p = document.querySelector('.legais'); p.hidden = false;
     LEGAIS.forEach(([t, u]) => { const a = document.createElement('a'); a.href = u; a.textContent = t; a.style.marginRight = '16px'; p.append(a); });
   }
+</script>
+<script>
+  // leva a origem do anúncio (utm, src, sck) pro checkout da Eduzz
+  (() => {
+    const veio = new URLSearchParams(location.search);
+    document.querySelectorAll('a[href*="chk.eduzz.com"]').forEach(a => {
+      const u = new URL(a.href);
+      ['src','sck','utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(k => { if (veio.get(k)) u.searchParams.set(k, veio.get(k)); });
+      a.href = u;
+    });
+  })();
 </script>
 </body>
 </html>
