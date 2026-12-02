@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oferta relâmpago de Natal | GaitaON + gaita SHG Hering</title>
+<meta name="description" content="Neste Natal, aprenda a tocar gaita com 15 minutos por dia. Curso GaitaON com acesso vitalício e uma gaita SHG Hering entregue na sua casa.">
+<meta property="og:title" content="Neste Natal, o presente é tocar gaita">
+<meta property="og:description" content="Curso GaitaON vitalício + gaita SHG Hering com frete incluso.">
+<meta property="og:image" content="../img/gaita.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&family=Playfair+Display:ital,wght@0,600;0,800;1,600;1,800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --noite:#170d07;
+    --madeira:#26160c;
+    --latao:#d9a64e;
+    --latao-claro:#f0cf8a;
+    --creme:#f6ecdc;
+    --tinta:#2a1a10;
+    --azevinho:#b3261e;
+    --azevinho-escuro:#7e1712;
+    --pinho:#1f3d2c;
+    --serif:"Playfair Display",Georgia,serif;
+    --sans:"Figtree",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);background:var(--noite);color:var(--creme);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  img,video,iframe{display:block;max-width:100%}
+  img{height:auto}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--latao-claro);outline-offset:3px;border-radius:4px}
+  .miolo{width:100%;max-width:680px;margin:0 auto;padding:0 22px}
+  .largo{max-width:1080px}
+  section{padding:72px 0}
+  h1,h2,h3{font-family:var(--serif);font-weight:800;line-height:1.12;letter-spacing:-.01em}
+  h2{font-size:clamp(30px,7.4vw,44px);margin-bottom:18px}
+  h3{font-size:22px;margin-bottom:6px}
+  p+p{margin-top:14px}
+  .suave{color:rgba(246,236,220,.72)}
+
+  /* botão */
+  .botao{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:19px 22px;border-radius:14px;background:var(--azevinho);color:#fff;font-weight:800;font-size:18px;text-decoration:none;text-align:center;line-height:1.25;box-shadow:0 6px 0 var(--azevinho-escuro);transition:transform .12s,box-shadow .12s}
+  .botao:hover{background:#c22c23}
+  .botao:active{transform:translateY(4px);box-shadow:0 2px 0 var(--azevinho-escuro)}
+  .botao.claro{background:transparent;color:var(--creme);border:2px solid rgba(246,236,220,.35);box-shadow:none}
+  .botao.claro:hover{border-color:var(--latao)}
+  .garantia-mini{display:block;text-align:center;font-size:14px;color:rgba(246,236,220,.6);margin-top:14px}
+
+  /* topo */
+  .topo{position:absolute;top:0;left:0;right:0;z-index:5;padding:18px 0}
+  .topo .miolo{display:flex;align-items:center;justify-content:space-between}
+  .topo img{height:30px;width:auto}
+  .topo span{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--latao-claro);font-size:16px}
+
+  /* abertura */
+  .abertura{position:relative;padding:96px 0 64px;background:
+      radial-gradient(120% 70% at 50% 0%,rgba(179,38,30,.28),transparent 60%),
+      linear-gradient(180deg,#1f120a 0%,var(--noite) 100%);overflow:hidden}
+  .abertura .grade{display:grid;gap:36px}
+  .abertura h1{font-size:clamp(40px,11vw,68px);margin-bottom:18px}
+  .abertura h1 em{display:block;font-style:italic;font-weight:600;color:var(--latao-claro)}
+  .abertura .sub{font-size:18px;color:rgba(246,236,220,.82);max-width:34ch;margin-bottom:26px}
+  .selos{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;font-size:14px;color:rgba(246,236,220,.75)}
+  .selos li{list-style:none;display:flex;align-items:center;gap:7px}
+  .selos li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--latao)}
+
+  /* o presente embrulhado: a peça marcante da página */
+  .presente{position:relative;margin:6px 6px 26px;border-radius:18px;overflow:visible}
+  .presente .foto{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.55);transform:rotate(-2deg)}
+  .presente .foto img{width:100%;aspect-ratio:3/2;object-fit:cover}
+  .presente .fita-v,.presente .fita-h{position:absolute;background:linear-gradient(90deg,var(--azevinho-escuro),var(--azevinho) 30%,#d6463c 50%,var(--azevinho) 70%,var(--azevinho-escuro));box-shadow:0 0 12px rgba(0,0,0,.35)}
+  .presente .fita-v{top:0;bottom:0;left:72%;width:30px}
+  .presente .fita-h{left:0;right:0;top:62%;height:30px;background:linear-gradient(180deg,var(--azevinho-escuro),var(--azevinho) 30%,#d6463c 50%,var(--azevinho) 70%,var(--azevinho-escuro))}
+  .presente .laco{position:absolute;left:72%;top:62%;width:110px;transform:translate(-42%,-56%) rotate(-2deg);filter:drop-shadow(0 6px 8px rgba(0,0,0,.4))}
+  .etiqueta{position:absolute;left:-4px;bottom:-30px;transform:rotate(-6deg);background:#e8d2a6;color:var(--tinta);padding:12px 18px 12px 30px;border-radius:6px 14px 14px 6px;font-family:var(--serif);font-style:italic;font-weight:600;font-size:17px;line-height:1.25;box-shadow:0 10px 20px rgba(0,0,0,.4);max-width:230px}
+  .etiqueta::before{content:"";position:absolute;left:11px;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:var(--noite)}
+  .etiqueta small{display:block;font-family:var(--sans);font-style:normal;font-weight:700;font-size:12px;color:var(--azevinho-escuro)}
+  @media (prefers-reduced-motion:no-preference){
+    .presente .foto{animation:chega .9s cubic-bezier(.2,.8,.2,1) both}
+    .presente .fita-v{animation:fitav .7s .5s ease-out both}
+    .presente .fita-h{animation:fitah .7s .6s ease-out both}
+    .presente .laco,.etiqueta{animation:surge .5s 1.1s ease-out both}
+  }
+  @keyframes chega{from{opacity:0;transform:rotate(-6deg) translateY(30px) scale(.94)}}
+  @keyframes fitav{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+  @keyframes fitah{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+  @keyframes surge{from{opacity:0;transform:translate(-42%,-56%) scale(.5)}}
+  .etiqueta{animation-name:surgeetq!important}
+  @keyframes surgeetq{from{opacity:0;transform:rotate(-14deg) translateY(10px)}}
+
+  /* fita com texto */
+  .fita{background:var(--azevinho);color:var(--latao-claro);border-block:3px solid var(--latao);padding:11px 0;overflow:hidden;white-space:nowrap;font-family:var(--serif);font-style:italic;font-weight:600;font-size:17px}
+  .fita div{display:inline-block;animation:corre 30s linear infinite}
+  .fita span{margin:0 22px}
+  @keyframes corre{to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion:reduce){.fita div{animation:none}}
+
+  /* seções claras */
+  .clara{background:var(--creme);color:var(--tinta)}
+  .clara .suave{color:rgba(42,26,16,.72)}
+  .verde{background:var(--pinho)}
+
+  .video{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000;margin-top:26px}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+  .gaita-foto{border-radius:16px;margin:26px 0 8px;box-shadow:0 18px 40px rgba(42,26,16,.25)}
+  .nota{font-size:14px;color:rgba(42,26,16,.6)}
+  .shg{display:flex;gap:16px;align-items:center;margin-top:28px;padding-top:24px;border-top:1px solid rgba(42,26,16,.15)}
+  .shg img{width:130px;background:var(--noite);padding:10px 12px;border-radius:10px}
+
+  /* depoimentos */
+  .alunos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+  .aluno video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;background:#000}
+  .aluno p{font-weight:700;font-size:15px;margin-top:8px}
+
+  /* como funciona */
+  .pilares{margin-top:30px;display:grid;gap:26px}
+  .pilar{padding-left:20px;border-left:3px solid var(--latao)}
+  .pilar h3{color:var(--latao-claro)}
+
+  /* módulos */
+  .modulos{margin-top:28px;border-top:1px solid rgba(42,26,16,.15)}
+  .modulos details{border-bottom:1px solid rgba(42,26,16,.15)}
+  .modulos summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:44px 1fr 22px;gap:10px;align-items:baseline;padding:16px 0;font-weight:700;font-size:17px;line-height:1.35}
+  .modulos summary::-webkit-details-marker{display:none}
+  .modulos summary b{font-family:var(--serif);font-style:italic;color:var(--azevinho);font-size:20px}
+  .modulos summary::after{content:"+";font-size:22px;color:var(--azevinho);justify-self:end}
+  .modulos details[open] summary::after{content:"–"}
+  .modulos ul{list-style:none;padding:0 0 18px 54px;font-size:15px;color:rgba(42,26,16,.75)}
+  .modulos li+li{margin-top:4px}
+  .breve{font-size:12px;font-weight:800;background:var(--pinho);color:#fff;border-radius:99px;padding:2px 9px;margin-left:6px;vertical-align:2px}
+
+  /* valor */
+  .conta{margin-top:26px;font-size:15.5px}
+  .conta li{list-style:none;display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px dashed rgba(246,236,220,.18)}
+  .conta li span:last-child{white-space:nowrap;color:rgba(246,236,220,.65)}
+  .conta .total{border-bottom:0;padding-top:16px;font-weight:800;font-size:18px}
+  .conta .total span:last-child{color:var(--creme);text-decoration:line-through;text-decoration-color:var(--azevinho);text-decoration-thickness:3px}
+  .produtos{border-radius:14px;margin-top:28px}
+
+  /* oferta */
+  .oferta{background:
+      radial-gradient(90% 50% at 50% 0%,rgba(217,166,78,.16),transparent 70%),
+      var(--madeira)}
+  .oferta h2{text-align:center}
+  .oferta .intro{text-align:center;margin-bottom:30px}
+  .planos{display:grid;gap:22px}
+  .plano{position:relative;background:var(--creme);color:var(--tinta);border-radius:20px;padding:26px 22px 24px}
+  .plano.principal{border:3px solid var(--latao);box-shadow:0 24px 50px rgba(0,0,0,.45)}
+  .plano .pendurado{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--azevinho);color:#fff;font-weight:800;font-size:14px;padding:6px 16px;border-radius:99px;white-space:nowrap}
+  .plano h3{font-size:25px;margin-top:6px}
+  .plano .pra{font-size:15px;color:rgba(42,26,16,.65)}
+  .plano img{border-radius:12px;margin:16px 0 4px}
+  .preco{margin:16px 0 4px}
+  .preco s{font-size:15px;color:rgba(42,26,16,.55)}
+  .preco strong{display:block;font-family:var(--serif);font-size:44px;line-height:1.05;color:var(--azevinho-escuro)}
+  .preco strong small{font-family:var(--sans);font-size:18px;font-weight:700}
+  .preco span{font-size:16px;font-weight:600}
+  .inclui{margin:18px 0 22px;font-size:15.5px}
+  .inclui li{list-style:none;padding:5px 0 5px 28px;position:relative}
+  .inclui li::before{content:"";position:absolute;left:2px;top:10px;width:14px;height:8px;border-left:3px solid var(--pinho);border-bottom:3px solid var(--pinho);transform:rotate(-45deg)}
+  .inclui li.nao{color:rgba(42,26,16,.5)}
+  .inclui li.nao::before{border:0;width:14px;height:3px;background:rgba(42,26,16,.4);top:13px;transform:none}
+  .inclui li.destaque{font-weight:800}
+  .plano .botao.claro{color:var(--tinta);border-color:rgba(42,26,16,.3)}
+  .garantia{display:flex;gap:16px;align-items:center;margin-top:30px;padding:18px 20px;border:1px solid rgba(217,166,78,.4);border-radius:16px;font-size:15.5px}
+  .garantia b{font-family:var(--serif);font-size:38px;line-height:1;color:var(--latao-claro)}
+
+  /* bônus */
+  .bonus{display:grid;gap:22px;margin-top:28px}
+  .bonus div{display:grid;grid-template-columns:38px 1fr;gap:4px 14px}
+  .bonus i{grid-row:span 2;font-style:normal;font-size:28px;line-height:1.1}
+  .bonus h3{font-size:20px;margin:0}
+  .whats{width:min(100%,340px);margin:34px auto 0}
+
+  /* professor */
+  .professor .fotos{display:grid;grid-template-columns:1.1fr 1fr;gap:12px;margin:26px 0}
+  .professor .fotos img{border-radius:14px;width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+  .numeros{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}
+  .numeros b{display:block;font-family:var(--serif);font-size:30px;color:var(--azevinho);line-height:1.1}
+  .numeros span{font-size:14px;color:rgba(42,26,16,.7)}
+
+  /* perguntas */
+  .faq details{border-bottom:1px solid rgba(246,236,220,.15)}
+  .faq summary{cursor:pointer;list-style:none;padding:18px 34px 18px 0;position:relative;font-weight:700;line-height:1.4}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:24px;color:var(--latao)}
+  .faq details[open] summary::after{content:"–"}
+  .faq details p{padding:0 0 20px;color:rgba(246,236,220,.72);font-size:16px}
+
+  footer{padding:40px 0 120px;font-size:13.5px;color:rgba(246,236,220,.55);border-top:1px solid rgba(246,236,220,.1)}
+  footer p+p{margin-top:8px}
+  footer img{height:24px;width:auto;margin-bottom:16px}
+
+  /* botão que acompanha no celular */
+  .fixo{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(23,13,7,.94);backdrop-filter:blur(6px);border-top:1px solid rgba(217,166,78,.3);transform:translateY(110%);transition:transform .3s}
+  .fixo.mostra{transform:none}
+  .fixo .botao{padding:15px;font-size:17px}
+
+  /* relâmpago: barra com contagem */
+  .barra{position:sticky;top:0;z-index:30;background:var(--azevinho);color:#fff;border-bottom:3px solid var(--latao);padding:9px 14px;display:flex;align-items:center;justify-content:center;gap:10px;font-weight:800;font-size:14.5px;text-align:center}
+  .barra .tempo{font-variant-numeric:tabular-nums;color:var(--latao-claro);font-size:16px;white-space:nowrap}
+  .topo{top:44px}
+  .relogio{display:flex;gap:8px;margin-top:22px}
+  .relogio div{text-align:center}
+  .relogio b{display:block;min-width:58px;padding:10px 6px;border-radius:10px;background:rgba(246,236,220,.08);border:1px solid rgba(217,166,78,.45);font-family:var(--serif);font-size:30px;line-height:1;font-variant-numeric:tabular-nums;color:var(--creme)}
+  .relogio span{font-size:12px;color:rgba(246,236,220,.6)}
+  .oferta .relogio{justify-content:center;margin:0 0 34px}
+  .ate{font-size:15px;color:var(--latao-claro);font-weight:700;margin-top:18px}
+  .oferta .ate{text-align:center;margin:-8px 0 14px}
+  .acabou{font-weight:800;color:var(--latao-claro)}
+
+  @media (min-width:900px){
+    section{padding:100px 0}
+    .abertura{padding:130px 0 100px}
+    .abertura .grade{grid-template-columns:1fr 1.05fr;align-items:center;gap:56px}
+    .abertura .botao{width:auto;display:inline-flex;padding:19px 36px}
+    .planos{grid-template-columns:1.1fr 1fr;align-items:start}
+    .alunos{grid-template-columns:repeat(4,1fr)}
+    .fixo{display:none}
+  }
+</style>
+</head>
+<body>
+
+<a class="barra" href="#oferta" style="text-decoration:none">⚡ Oferta relâmpago de Natal acaba em <span class="tempo" data-curto>--</span></a>
+
+<header class="topo">
+  <div class="miolo largo">
+    <img src="../img/logo.webp" alt="GaitaON" width="400" height="94">
+    <span>Oferta relâmpago</span>
+  </div>
+</header>
+
+<main>
+<section class="abertura">
+  <div class="miolo largo grade">
+    <div>
+      <h1>Seu presente de Natal <em>tem pouco tempo.</em></h1>
+      <p class="sub">Curso GaitaON com acesso vitalício e uma gaita SHG Hering entregue na sua casa, no preço relâmpago de Natal. Com 15 minutos por dia você sai do zero e chega no seu primeiro repertório, sem precisar de dom.</p>
+      <a class="botao" href="#oferta">Garantir o preço relâmpago</a>
+      <p class="ate" data-ate></p>
+      <div class="relogio" data-relogio></div>
+      <ul class="selos">
+        <li>Gaita e frete inclusos</li>
+        <li>Acesso para sempre</li>
+        <li>Garantia de 15 dias</li>
+      </ul>
+    </div>
+    <div class="presente" aria-hidden="true">
+      <div class="foto">
+        <img src="../img/gaita.webp" alt="" width="1000" height="667">
+        <div class="fita-v"></div>
+        <div class="fita-h"></div>
+      </div>
+      <svg class="laco" viewBox="0 0 120 80"><defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#7e1712"/><stop offset=".5" stop-color="#d6463c"/><stop offset="1" stop-color="#7e1712"/></linearGradient></defs><path d="M60 40 C40 10 8 4 6 22 C4 40 36 46 60 40Z" fill="url(#l)"/><path d="M60 40 C80 10 112 4 114 22 C116 40 84 46 60 40Z" fill="url(#l)"/><path d="M56 42 L38 76 L50 72 L56 80 L60 44Z M64 42 L82 76 L70 72 L64 80 L60 44Z" fill="#9e1f18"/><ellipse cx="60" cy="40" rx="11" ry="9" fill="#c2342b"/></svg>
+      <div class="etiqueta"><small>Para:</small>quem sempre quis tocar</div>
+    </div>
+  </div>
+</section>
+
+<div class="fita" aria-hidden="true"><div><span>Oferta relâmpago de Natal</span>✦<span>gaita SHG Hering inclusa</span>✦<span>frete incluso</span>✦<span>acesso vitalício</span>✦<span>Oferta relâmpago de Natal</span>✦<span>gaita SHG Hering inclusa</span>✦<span>frete incluso</span>✦<span>acesso vitalício</span></div></div>
+
+<section class="clara">
+  <div class="miolo">
+    <h2>Veja como iniciantes aprendem mesmo com a rotina corrida</h2>
+    <p class="suave">Aperte o play e veja como é uma aula por dentro.</p>
+    <div class="video"><iframe src="https://www.youtube.com/embed/oysi7gqeX8s" title="Como funciona o GaitaON" referrerpolicy="strict-origin-when-cross-origin"loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+  </div>
+</section>
+
+<section class="clara" style="padding-top:0">
+  <div class="miolo">
+    <h2>A gaita vem embrulhada junto com o curso</h2>
+    <p>Ao se inscrever, você recebe em casa uma gaita SHG Hering. Nada de pesquisar qual comprar para começar: ela chega pronta pra primeira aula, com o frete por nossa conta.</p>
+    <img class="gaita-foto" src="../img/gaita-oferta.webp" alt="Gaita SHG Hering Master Blues" width="800" height="450" loading="lazy">
+    <p class="nota">*Na opção Curso Vitalício + Gaita.</p>
+    <div class="shg">
+      <img src="../img/shg.webp" alt="SHG Hering, desde 1923" width="600" height="169" loading="lazy">
+      <p class="suave" style="font-size:15.5px">"Uso gaitas SHG em todos os meus shows, gravações e aulas, e sou artista representante da marca no Brasil. É a maior marca de gaitas da América Latina, com mais de 100 anos de tradição e gaitas feitas à mão." <b>Felipe Custódio</b></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="miolo largo">
+    <h2>Quem já está tocando</h2>
+    <p class="suave">Alunos do GaitaON mostrando o que aprenderam.</p>
+    <div class="alunos">
+      <div class="aluno"><video src="https://media.base44.com/videos/public/69bbe7bcd0ec3f81e02c5441/a55624a5b_MarcioVincius.MP4#t=0.5" controls preload="metadata" playsinline></video><p>Márcio Vinícius</p></div>
+      <div class="aluno"><video src="https://media.base44.com/videos/public/69bbe7bcd0ec3f81e02c5441/f3559e886_MuriloMoraes.MP4#t=0.5" controls preload="metadata" playsinline></video><p>Murilo Moraes</p></div>
+      <div class="aluno"><video src="https://media.base44.com/videos/public/69bbe7bcd0ec3f81e02c5441/440474261_TicoGonalves.MP4#t=0.5" controls preload="metadata" playsinline></video><p>Tico Gonçalves</p></div>
+      <div class="aluno"><video src="https://media.base44.com/videos/public/69bbe7bcd0ec3f81e02c5441/efff87926_VirgniaHermann.mov#t=0.5" controls preload="metadata" playsinline></video><p>Virgínia Hermann</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="verde">
+  <div class="miolo">
+    <h2>Como o método funciona</h2>
+    <p class="suave">Três coisas que andam juntas desde a primeira aula.</p>
+    <div class="pilares">
+      <div class="pilar"><h3>Consciência</h3><p class="suave">Você entende o que está fazendo e por que funciona. Não decora notas: desenvolve musicalidade de verdade e ganha autonomia pra seguir evoluindo sozinho.</p></div>
+      <div class="pilar"><h3>Prática</h3><p class="suave">Cada módulo diz exatamente o que praticar naquele momento. Sem dúvida do que fazer e sem sessões longas: 15 a 20 minutos com direção valem mais que 2 horas perdidas.</p></div>
+      <div class="pilar"><h3>Criação</h3><p class="suave">Você faz música desde o início, sem escalas infinitas antes de tocar. Cada exercício já é uma melodia.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="clara">
+  <div class="miolo">
+    <h2>Tudo o que você vai aprender</h2>
+    <p class="suave">10 módulos, do zero absoluto até o blues e a improvisação. Toque em cada um pra ver as aulas.</p>
+    <div class="modulos">
+      <details><summary><b>1</b>O que você precisa saber para tocar gaita de verdade</summary><ul><li>Apresentação</li><li>Aprendendo ao ouvir</li><li>Ouvir, cantar e tocar</li><li>Cuidados com a gaita</li><li>Com qual gaita começar</li></ul></details>
+      <details><summary><b>2</b>Construindo uma base sólida na gaita</summary><ul><li>Como manejar a gaita</li><li>Técnica de sopro de bico</li><li>Respirando pela gaita</li></ul></details>
+      <details><summary><b>3</b>O mapa para tocar suas primeiras músicas</summary><ul><li>Mapa de notas</li><li>Escala diatônica</li><li>Notação musical e tablatura</li><li>Exercício: escala maior</li><li>Articulação e intervalos</li><li>O que são cifras</li></ul></details>
+      <details><summary><b>4</b>Como deixar o seu som mais expressivo</summary><ul><li>Vibrato de mão (wah-wah)</li><li>Exercícios de vibrato</li></ul></details>
+      <details><summary><b>5</b>Hora do show: seu primeiro repertório</summary><ul><li>Oh Susanna</li><li>All My Loving</li><li>O Leãozinho</li><li>Is This Love</li><li>Asa Branca</li></ul></details>
+      <details><summary><b>6</b>Ampliando o repertório na região média e aguda</summary><ul><li>Região aguda</li><li>Anunciação</li><li>Hallelujah</li></ul></details>
+      <details><summary><b>7</b>Região grave</summary><ul><li>1ª oitava</li><li>Acordes</li><li>2 aspirado: exercício</li><li>Progressão harmônica</li><li>Articulação em 3 oitavas</li><li>Boogie Woogie</li></ul></details>
+      <details><summary><b>8</b>Ampliando as possibilidades sonoras com bends</summary><ul><li>O que são bends</li><li>Exercícios de bends</li><li>Azul da Cor do Mar</li></ul></details>
+      <details><summary><b>9</b>Soando blues</summary><ul><li>2ª posição</li><li>2ª posição na prática</li><li>Primeiro blues</li><li>Tabela de notação</li><li>Double stop</li><li>Trinado (shake)</li><li>Big Walter Horton (tema)</li><li>Frases de blues</li></ul></details>
+      <details><summary><b>10</b><span>Improvisação <span class="breve">em breve</span></span></summary><ul><li>Conteúdo em produção, liberado pros alunos assim que ficar pronto.</li></ul></details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="miolo">
+    <h2>Quanto custaria tudo isso separado</h2>
+    <ul class="conta">
+      <li><span>Curso completo, acesso vitalício</span><span>R$ 479,00</span></li>
+      <li><span>Suporte direto pelo WhatsApp</span><span>R$ 197,00</span></li>
+      <li><span>Aulões mensais ao vivo</span><span>R$ 240,00</span></li>
+      <li><span>Comunidade exclusiva</span><span>R$ 97,00</span></li>
+      <li><span>Guia de repertório: Gaita Gospel</span><span>R$ 65,00</span></li>
+      <li><span>Guia de repertório: Blues, Folk e Rock</span><span>R$ 47,00</span></li>
+      <li><span>Guia de repertório: Pop Rock</span><span>R$ 47,00</span></li>
+      <li><span>Guia de estudos: Ritmo e Constância</span><span>R$ 90,00</span></li>
+      <li><span>Áudios de acompanhamento (backing tracks)</span><span>R$ 97,00</span></li>
+      <li><span>Gaita SHG Hering</span><span>R$ 392,00</span></li>
+      <li class="total"><span>Total</span><span>R$ 1.751,00</span></li>
+    </ul>
+    <p style="margin-top:22px;font-family:var(--serif);font-style:italic;font-size:24px;line-height:1.3;color:var(--latao-claro)">Na oferta relâmpago de Natal você leva tudo isso por uma fração desse valor.</p>
+    <img class="produtos" src="../img/produtos.webp" alt="Materiais do curso GaitaON e a gaita na caixa" width="1000" height="563" loading="lazy">
+  </div>
+</section>
+
+<section class="oferta" id="oferta">
+  <div class="miolo largo">
+    <h2>Oferta relâmpago de Natal</h2>
+    <p class="intro suave">Pague uma vez e acesse para sempre, sem mensalidade.</p>
+    <p class="ate" data-ate></p>
+    <div class="relogio" data-relogio></div>
+    <div class="planos">
+      <article class="plano principal">
+        <span class="pendurado">⚡ Preço relâmpago de Natal</span>
+        <h3>Curso Vitalício + Gaita SHG Hering</h3>
+        <p class="pra">Tudo incluso, com a gaita entregue em casa</p>
+        <img src="../img/gaita-oferta.webp" alt="" width="800" height="450" loading="lazy">
+        <div class="preco"><s>de R$ 679,70</s><strong><small>12x de</small> R$ 46,54</strong><span>ou R$ 450,00 à vista</span></div>
+        <ul class="inclui">
+          <li>Curso completo com acesso vitalício</li>
+          <li>Suporte direto pelo WhatsApp</li>
+          <li>Comunidade exclusiva</li>
+          <li>Aulão ao vivo todo mês</li>
+          <li>Todos os bônus</li>
+          <li class="destaque">Gaita SHG Hering inclusa</li>
+          <li class="destaque">Frete da gaita incluso</li>
+        </ul>
+        <a class="botao" href="https://chk.eduzz.com/naycyw5y">Quero o curso + a gaita</a>
+      </article>
+      <article class="plano">
+        <h3>Curso Vitalício</h3>
+        <p class="pra">Para quem já tem gaita</p>
+        <div class="preco"><s>de R$ 479,70</s><strong><small>12x de</small> R$ 36,20</strong><span>ou R$ 350,00 à vista</span></div>
+        <ul class="inclui">
+          <li>Curso completo com acesso vitalício</li>
+          <li>Suporte pelo WhatsApp</li>
+          <li>Comunidade exclusiva</li>
+          <li>Aulão ao vivo todo mês</li>
+          <li>Todos os bônus</li>
+          <li class="nao">Gaita não inclusa</li>
+        </ul>
+        <a class="botao claro" href="https://chk.eduzz.com/kxztreth">Quero só o curso</a>
+      </article>
+    </div>
+    <div class="garantia miolo" style="padding:18px 20px">
+      <b>15</b>
+      <p>dias de garantia incondicional. Se não gostar, devolvemos 100% do valor, sem perguntas e sem burocracia.</p>
+    </div>
+  </div>
+</section>
+
+<section class="clara">
+  <div class="miolo">
+    <h2>Você não vai estudar sozinho</h2>
+    <p class="suave">Enquanto muito curso deixa o aluno no vácuo, aqui você fala com o professor Felipe no privado pelo WhatsApp. As aulas são gravadas, com áudios e PDFs de apoio, e funcionam no celular, tablet ou computador.</p>
+    <div class="bonus">
+      <div><i>💬</i><h3>Suporte no WhatsApp do Felipe</h3><p class="suave">Tire suas dúvidas direto com ele e receba orientação pra evoluir com segurança.</p></div>
+      <div><i>🎄</i><h3>Aulão ao vivo todo mês</h3><p class="suave">Uma aula em grupo pra tirar dúvidas e ajustar sua prática.</p></div>
+      <div><i>🎶</i><h3>Comunidade de alunos</h3><p class="suave">Troque experiências com outros alunos e acesse materiais exclusivos.</p></div>
+    </div>
+    <img class="whats" src="../img/whatsapp.webp" alt="Mensagem de aluno no WhatsApp: Fala professor! Já estou começando a primeira música do repertório." width="560" height="560" loading="lazy">
+  </div>
+</section>
+
+<section class="clara professor" style="padding-top:0">
+  <div class="miolo">
+    <h2>Quem vai te ensinar</h2>
+    <div class="fotos">
+      <img src="../img/felipe.webp" alt="Felipe Custódio tocando gaita" width="600" height="900" loading="lazy">
+      <img src="../img/felipe2.webp" alt="Felipe Custódio no palco" width="700" height="700" loading="lazy">
+    </div>
+    <h3>Felipe Custódio</h3>
+    <p class="suave">Músico, compositor e educador musical, ensina gaita há mais de 10 anos. Licenciado em Música, estudou na Escuela de Blues de Madrid e é artista representante da SHG Hering.</p>
+    <p class="suave">O método nasceu de algo que ele via toda hora: gente com vontade real de aprender desistindo, não por falta de dedicação, mas por falta de direção.</p>
+    <div class="numeros">
+      <div><b>+10 anos</b><span>ensinando gaita</span></div>
+      <div><b>+300 alunos</b><span>no Brasil e no mundo</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="miolo">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Qual gaita devo usar no curso?</summary><p>A gaita diatônica SHG Hering, que já vai junto no plano Curso Vitalício + Gaita. Se você já tem uma gaita, na aula "Com qual gaita começar" o Felipe explica qual serve.</p></details>
+    <details><summary>Quanto custa a gaita e o frete?</summary><p>Nada a mais. No plano Curso + Gaita, a gaita SHG Hering e o frete já estão inclusos. Ela é enviada direto pra sua casa.</p></details>
+    <details><summary>Nunca toquei nenhum instrumento. Vou conseguir acompanhar?</summary><p>Com certeza. O curso foi feito pra quem nunca teve contato com teoria musical nem tocou nenhum instrumento.</p></details>
+    <details><summary>As aulas são gravadas?</summary><p>Sim. São organizadas por módulos e você pode voltar e assistir quantas vezes quiser.</p></details>
+    <details><summary>Posso imprimir os exercícios e as tablaturas?</summary><p>Sim. Todas as aulas têm arquivos de texto e áudio pra baixar e imprimir.</p></details>
+    <details><summary>Como sei se estou evoluindo do jeito certo?</summary><p>Você tem acesso a um grupo exclusivo onde posta seus vídeos e dúvidas, e o professor Felipe acompanha sua evolução. Outros alunos que passaram pelas mesmas dificuldades também ajudam.</p></details>
+    <details><summary>O acesso tem data pra acabar?</summary><p>Não. O acesso é vitalício: assista quando e onde quiser, sem prazo de validade.</p></details>
+    <details><summary>Em quanto tempo toco minha primeira música?</summary><p>Estudando com frequência, em média em duas semanas você já começa o repertório e toca sua primeira música. Isso depende da sua dedicação.</p></details>
+    <details><summary>Tenho medo de comprar curso online. Como posso confiar?</summary><p>O GaitaON já foi validado por centenas de alunos de todo o Brasil, e você vê os resultados aqui na página. Além disso, você tem 15 dias de garantia.</p></details>
+    <details><summary>Dá pra assistir pelo celular?</summary><p>Sim. A Eduzz tem um aplicativo pra você acessar o curso de onde quiser.</p></details>
+    <details><summary>Como funciona a garantia?</summary><p>Depois da compra você tem 15 dias de garantia incondicional. Se o curso não for o que você esperava, pede 100% do dinheiro de volta. A garantia é feita pela Eduzz.</p></details>
+    <details><summary>Quais são as formas de pagamento?</summary><p>Cartão de crédito em até 12x (dá pra usar 2 cartões), PayPal ou boleto. No boleto a inscrição só vale depois da compensação, e não dá pra parcelar.</p></details>
+    <a class="botao" href="#oferta" style="margin-top:34px">Garantir o preço relâmpago</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="miolo">
+    <img src="../img/logo.webp" alt="GaitaON" width="400" height="94">
+    <p>GaitaON Educação Musical Ltda.</p>
+    <p>Suporte: <a href="mailto:suporte@gaitaon.com.br">suporte@gaitaon.com.br</a>, de segunda a sexta, das 9h às 18h (horário de Brasília).</p>
+    <p>Este produto é de caráter educacional. Os resultados podem variar de acordo com a dedicação de cada aluno.</p>
+    <p>© 2026 GaitaON. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<div class="fixo" id="fixo"><a class="botao" href="#oferta">Garantir o preço relâmpago</a></div>
+
+<script>
+  // ===== QUANDO A OFERTA ACABA (horário de Brasília) =====
+  const FIM = new Date('2026-12-06T23:59:59-03:00');
+  const TEXTO_FIM = 'Vale até domingo, 06/12, às 23h59.';
+  // ========================================================
+  const dois = n => String(n).padStart(2, '0');
+  document.querySelectorAll('[data-ate]').forEach(el => el.textContent = TEXTO_FIM);
+  function conta(){
+    const falta = Math.max(0, FIM - Date.now());
+    const d = Math.floor(falta / 864e5), h = Math.floor(falta % 864e5 / 36e5), m = Math.floor(falta % 36e5 / 6e4), s = Math.floor(falta % 6e4 / 1e3);
+    if (!falta) {
+      document.querySelectorAll('[data-curto]').forEach(el => el.textContent = 'encerrada');
+      document.querySelectorAll('[data-relogio]').forEach(el => el.innerHTML = '<p class="acabou">A oferta relâmpago terminou.</p>');
+      return;
+    }
+    document.querySelectorAll('[data-curto]').forEach(el => el.textContent = (d ? d + 'd ' : '') + dois(h) + ':' + dois(m) + ':' + dois(s));
+    document.querySelectorAll('[data-relogio]').forEach(el => el.innerHTML =
+      [[d,'dias'],[h,'horas'],[m,'min'],[s,'seg']].map(([v,r]) => '<div><b>' + dois(v) + '</b><span>' + r + '</span></div>').join(''));
+  }
+  conta(); setInterval(conta, 1000);
+
+  // botão fixo aparece depois da abertura e some quando a oferta está na tela
+  const fixo = document.getElementById('fixo');
+  const oferta = document.getElementById('oferta');
+  let ofertaVisivel = false;
+  new IntersectionObserver(([e]) => { ofertaVisivel = e.isIntersecting; atualiza(); }).observe(oferta);
+  function atualiza(){ fixo.classList.toggle('mostra', scrollY > 600 && !ofertaVisivel); }
+  addEventListener('scroll', atualiza, { passive: true });
+</script>
+</body>
+</html>
